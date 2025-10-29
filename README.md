@@ -97,3 +97,4 @@ Created by `ABHISHEK VEERAMALLA`
 
 Subscribe for more DevOps + MLOps content on the YouTube Channel - `Abhishek.Veeramalla`
 
+# simple-MLops-project-FastAPI-Docker-k8s-
